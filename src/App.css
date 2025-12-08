@@ -76,6 +76,7 @@ select {
   font-family: 'Segoe UI', sans-serif;
   transition: all 0.3s ease;
   background-color: #f8f9fa;
+  color: #242424;
 }
 
 input[type="text"]:focus,
