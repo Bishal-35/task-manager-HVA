@@ -9,7 +9,7 @@ A modern, feature-rich task management application built with React and Vite. Ma
 - **Pagination**: Browse tasks with 5 tasks per page
 - **Progress Tracking**: Visual progress bar showing completion percentage
 - **Persistent Storage**: Tasks saved to localStorage automatically
-- **Responsive Design**: Clean, modern UI with smooth interactions
+- **Responsive Design**: Clean, light-mode UI with smooth interactions
 - **Edit Modal**: Update tasks with a dedicated modal interface
 
 ## Prerequisites
@@ -110,6 +110,7 @@ src/
 - Each task has a unique UUID identifier
 - Filtering and pagination work independently and together
 - Modal overlay prevents interaction with background while editing
+- Light mode styling ensures consistent, readable UI across all devices
 
 ## License
 
