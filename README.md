@@ -22,7 +22,7 @@ A modern, feature-rich task management application built with React and Vite. Ma
 1. **Clone or navigate to the project directory**
 
    ```bash
-   cd e:\HVA\placement_react\task-manager-HVA
+   cd task-manager-HVA
    ```
 
 2. **Install dependencies**
